@@ -1,0 +1,22 @@
+.table {
+  width: 600px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+.thead {
+  background-color: #00bcd4;
+  color: white;
+  text-transform: uppercase;
+}
+th, td {
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #e4e9f0;
+}
+.row:nth-child(even) {
+  background-color: #f2f2f2;
+}
+.type {
+  text-transform: capitalize;
+}
